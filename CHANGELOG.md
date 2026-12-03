@@ -4,6 +4,23 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
+## [4.2.0](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/compare/react-helsinki-headless-cms-v4.1.0...react-helsinki-headless-cms-v4.2.0) (2026-12-03)
+
+
+### Features
+
+* Generate third-party license notices for Storybook ([bde723a](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/bde723a5498f030864ae9c0a81a156e13073c421))
+
+
+### Bug Fixes
+
+* Stop inlining runtime dependencies into dist ([ded687c](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/ded687c24f35f491fc23d8d888ade9eed1b74d24))
+
+
+### Dependencies
+
+* Bump follow-redirects from 1.16.1 to 1.16.3 ([4159d43](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/4159d431635baec06cafd4739cdebcdc216338c7))
+
 ## [4.1.0](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/compare/react-helsinki-headless-cms-v4.0.3...react-helsinki-headless-cms-v4.1.0) (2026-10-29)
 
 
