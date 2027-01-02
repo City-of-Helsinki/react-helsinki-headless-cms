@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
+## [4.2.1](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/compare/react-helsinki-headless-cms-v4.2.0...react-helsinki-headless-cms-v4.2.1) (2027-01-02)
+
+
+### Dependencies
+
+* Bump cross-spawn from 7.0.6 to 7.1.2 ([c3c89f8](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/c3c89f8f8c7a63ebff16ec8abffcd7c7ba440e85))
+* Bump dompurify from 3.4.17 to 3.5.2 ([c16ba18](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/c16ba18d700466d5da0c6499e60801c3ee801bdf))
+* Bump es-toolkit from 1.52.0 to 1.54.0 ([ed8f848](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/ed8f8484aabd28eda95c84b9528ef0eeecb7c5ec))
+* Bump parse5 from 8.0.1 to 8.1.1 ([4acb91d](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/4acb91dd2d40602c32306f9d653b766e57f4e5b2))
+* Bump vite from 8.3.5 to 8.3.7 ([b8b9b46](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/commit/b8b9b46e9d8b079579f4c9de6fcf885d29e00fd5))
+
 ## [4.2.0](https://github.com/City-of-Helsinki/react-helsinki-headless-cms/compare/react-helsinki-headless-cms-v4.1.0...react-helsinki-headless-cms-v4.2.0) (2026-12-03)
 
 
